@@ -1,0 +1,20 @@
+version: "1.0.0"
+display_name: "OA协同办公系统招投标商机雷达"
+display_name_en: "OA Collaborative Office System Tender Opportunity Radar"
+short_description: "OA协同办公系统招中标首页快查，核验公文流程、移动办公与集成对接"
+description: "查询OA协同办公系统与平台的新建、升级改造、信创适配、运维、集成实施与模块采购，以及公文管理与流转、流程审批与表单引擎、移动办公与统一待办、组织门户、督办会议、文档知识与接口对接及相关中标线索。默认全国近30天第1页，按需核验建设性质与系统范围、公文收发与版式、审批流程与表单配置、移动端与待办、组织架构与权限、门户与单点登录、第三方接口、历史数据迁移、等保密评与信创适配、并发与可用性、实施周期与验收、供应商资质业绩及价格构成；区分系统新建、升级改造、运维、集成实施、模块采购与采购意向，不把办公软件许可、办公家具用品设备、办公区装修租赁、政务信息化与数字政府总包、行政审批平台开发、无纸化会议与电子印章、统一身份认证、档案或ERP财务系统整体默认归入。分析默认近6个月并披露样本边界，不把关键词命中当确定可投商机。"
+default_prompt: "使用 $oa-collaborative-office-system-tender-opportunity-radar 查询OA协同办公系统招投标商机，默认全国近30天第1页，按需核验系统模块、公文流程与接口对接。"
+examples_zh:
+- "查询浙江近30天OA协同办公系统招投标商机，先展示第1页，按新建、升级改造、运维与公文流程模块分类。"
+- "核验我提供的OA协同办公系统采购公告，整理建设性质与系统范围、公文流转与表单审批、移动端与统一待办、组织权限与单点登录接口、数据迁移、等保信创、实施周期验收与资质业绩。"
+- "分析OA协同办公系统招中标情况，未指定时间时默认近6个月，区分新建、升级改造、运维、集成实施与模块采购，并说明样本覆盖与金额可比性限制。"
+examples_en:
+- "Find OA collaborative office system tender opportunities in Zhejiang from the past 30 days, starting with page one and grouping new builds, upgrades, operations and document workflow modules."
+- "Check my OA collaborative office procurement notice for build type, system scope, document flow and form approval, mobile and to-do features, org permissions, single sign-on APIs, data migration, compliance, schedule, acceptance and supplier qualifications."
+- "Analyze OA collaborative office tenders and awards, defaulting to the past six calendar months when unspecified, separating new builds, upgrades, operations, integration and module purchases while disclosing sample and amount-comparability limits."
+interface:
+  display_name: "OA协同办公系统招投标商机雷达"
+  short_description: "OA协同办公系统招中标首页快查，核验公文流程、移动办公与集成对接"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $oa-collaborative-office-system-tender-opportunity-radar 查询OA协同办公系统招投标商机，默认全国近30天第1页，按需核验系统模块、公文流程与接口对接。"
